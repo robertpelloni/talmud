@@ -51,7 +51,7 @@ English Talmud.**
 | Steinsaltz / Koren | 1967– | The modern standard. Not public domain. |
 | Sefaria community translations | 2010s– | Open-licensed (various CC terms by text) — a modern route whose license posture Robert would rule on separately. |
 
-**THE RULING ROBERT OWES — translation base and staging.**
+**THE RULING — DECIDED Dec 20, 2026 (record in §7) — translation base and staging.**
 Recommendation: **stage the Mishnah as volume one** — it is
 the Talmud's foundation document, self-contained, and its base
 question is the smallest: Rodkinson's Mishnah portions now, or
@@ -107,3 +107,27 @@ fact a §2 quotation base cannot hide.
 ## 6. The grouping this book lives in — The Mishnah's grid and the two Gemaras
 
 The Talmud's grouping is a commentary structure: the Mishnah's six topical orders are the grid; the Yerushalmi and the Bavli are that grid with centuries of argument hung on it, tractate by tractate; the Tosefta and the halakhic midrashim are its penumbra. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **Staging — DECIDED: the Mishnah is volume one.** The Bavli
+  follows as volume two on whatever base route is ruled.
+- **Translation base — NOT DECIDED; the gap stands as
+  recorded in §3.** Rodkinson (1896–1903) is public domain but
+  abridged and partial; Danby's *Mishnah* (1933) becomes US
+  public domain on **Jan 1, 2029**; Soncino and Steinsaltz are
+  in copyright. The Sefaria open-license route remains a
+  **separate license ruling**, not made here; no rights holder
+  has been contacted. This project's generation waits on the
+  base ruling as well as on the program hold.
+- Still open (not decided): aggadah in scope from the start
+  (recommended); the Yerushalmi as a §4 witness
+  (recommended).

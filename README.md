@@ -32,8 +32,7 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Staging + base — Mishnah as volume one (recommended); Rodkinson is partial PD, Danby is US-PD from 2029, Sefaria is a license ruling
-- Aggadah in scope from the start — recommended yes
-- Yerushalmi as §4 witness — recommended
+- Staging: **Mishnah as volume one**
+- Base: **NOT decided — the gap stands** (Rodkinson partial-PD; Danby US-PD Jan 1, 2029; Sefaria = a separate license ruling, unmade; nobody contacted)
