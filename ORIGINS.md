@@ -103,3 +103,7 @@ fact a §2 quotation base cannot hide.
   reduction would misrepresent the book).
 - Yerushalmi: in scope as a parallel witness (recommendation:
   §4 witness, not a separate run) or out entirely.
+
+## 6. The grouping this book lives in — The Mishnah's grid and the two Gemaras
+
+The Talmud's grouping is a commentary structure: the Mishnah's six topical orders are the grid; the Yerushalmi and the Bavli are that grid with centuries of argument hung on it, tractate by tractate; the Tosefta and the halakhic midrashim are its penumbra. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
