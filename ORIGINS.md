@@ -120,14 +120,23 @@ until he lifts it for this program.
 
 - **Staging — DECIDED: the Mishnah is volume one.** The Bavli
   follows as volume two on whatever base route is ruled.
-- **Translation base — NOT DECIDED; the gap stands as
-  recorded in §3.** Rodkinson (1896–1903) is public domain but
-  abridged and partial; Danby's *Mishnah* (1933) becomes US
-  public domain on **Jan 1, 2029**; Soncino and Steinsaltz are
-  in copyright. The Sefaria open-license route remains a
-  **separate license ruling**, not made here; no rights holder
-  has been contacted. This project's generation waits on the
-  base ruling as well as on the program hold.
+- **Translation base — DECIDED Dec 29, 2026 (Robert's
+  ruling, taking the lane's recommendation): Rodkinson
+  (1896–1903).** It is the only public-domain English base
+  available now. Two conditions ride with the pick, from the
+  recommendation he adopted: (1) Rodkinson's **abridged and
+  partial** nature is disclosed on the work's face, in its
+  front matter — never passed off as the whole text;
+  (2) the **Danby upgrade path is noted for Jan 1, 2029**,
+  when Danby's *Mishnah* (1933) enters US public domain and
+  the base can be re-ruled. Soncino and Steinsaltz remain in
+  copyright and unused. The Sefaria open-license route
+  remains a **separate license ruling**, not made; no rights
+  holder has been contacted. (This supersedes the Dec 20,
+  2026 state, where the base stood NOT DECIDED and the gap
+  was recorded in §3; the gap record stays in §3 as history.)
+  The program's hard blocker is cleared; generation slots
+  with the giants in the program queue.
 - Still open (not decided): aggadah in scope from the start
   (recommended); the Yerushalmi as a §4 witness
   (recommended).
