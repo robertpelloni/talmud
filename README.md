@@ -1,38 +1,37 @@
-# talmud
+# talmud — The Holier Mishnah / The Holier Talmud (staged)
 
-Mishnah and Talmud carried through the bible2 → 2.5 → 3 → 4 generations (the six orders as the unit grid; sugyot reduced as arguments by movement), to be released per volume as *The Holier Mishnah* / *The Holier Talmud*.
+*Documentation rewritten Dec 29, 2026 — current status and
+scope. Rulings quoted below are verbatim and stand as
+recorded.*
 
-**Tradition:** Judaism · **Status: STAGED, Dec 20, 2026** —
-origins + project definition only. Generation runs (the
-2 / 2.5 / 3 / 4 production) are **on hold** under Robert's
-Dec 20, 2026 direction until he lifts the hold for this program
-and the rulings below are landed.
+The Mishnah and Talmud carried through the holy-books method
+— the six orders as the unit grid, sugyot reduced as
+arguments by movement — to be released per volume as *The
+Holier Mishnah* / *The Holier Talmud*, and in time through
+their own 2.5 → 3 → 4 generations on the family pattern.
 
-## Contents
+## Status: STAGED — base ruled Dec 29, 2026; generation not begun
 
-- `ORIGINS.md` — the founding dossier: the book's origin,
-  original language(s) and earliest witnesses, public-domain
-  translation candidates of record, the base-text ruling
-  Robert owes, and how the book enters the process.
-- `BUILDER-PROMPT.md` — the canonical builder prompt (v3) with
-  this project's appendix.
-- `prompts.txt` — the canonical builder prompt v3, byte-identical
-  (13,446 B, SHA-256 33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340).
+- **Translation base: DECIDED (Robert, Dec 29, 2026) —
+  Rodkinson** (1896–1903), the only public-domain English
+  base available now. Two conditions ride with the ruling:
+  the base's **abridged/partial nature is disclosed in the
+  work's front matter**, and the **Danby upgrade path is
+  noted for 2029** (Danby enters US public domain Jan 1,
+  2029; Soncino and Steinsaltz remain in copyright). Full
+  record: `ORIGINS.md` §7.
+- **Scope:** Mishnah as volume one. Still open (dossier
+  recommendations, unruled): aggadah scope; the Yerushalmi
+  as a §4 witness.
+- **Slot:** with the giants (Rigveda, Pali Nikayas,
+  Mahabharata, Shakespeare) in the ladder order. The base
+  block that held this line is cleared; nothing generates
+  until the slot arrives.
+- Print editions are on HOLD until revenue/lift.
 
-## The process (when the hold lifts)
+See `ORIGINS.md` for the full dossier (sources, structure,
+groupings, decisions record) and `BUILDER-PROMPT.md` for the
+canonical builder prompt with this project's appendix.
 
-The bible2 method, unchanged: one folder per unit, five sections
-per unit — (1) source range, (2) reduction to the primitive
-registry, (3) rewrite built only from the reduction,
-(4) disagreements / tensions kept as data, never harmonized,
-(5) new primitives proposed. The 2.5 generation adds the trivia
-layer (the argued-over passages) at the 1,000× register; the 3
-generation combines with the NNT apparatus at 10,000×; the 4
-generation follows bible4's rule. Fidelity firewall throughout:
-base-text quotations and §3 rewrites keep their disciplined
-form; intensification lives in framing and commentary only.
-
-## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
-
-- Staging: **Mishnah as volume one**
-- Base: **NOT decided — the gap stands** (Rodkinson partial-PD; Danby US-PD Jan 1, 2029; Sefaria = a separate license ruling, unmade; nobody contacted)
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
